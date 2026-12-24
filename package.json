@@ -21,7 +21,7 @@
         "vue": "^3.4.0"
     },
     "overrides": {
-        "axios": "^1.20.0"
+        "axios": "^1.23.0"
     },
     "dependencies": {
         "@tiptap/extension-link": "^3.31.2",
